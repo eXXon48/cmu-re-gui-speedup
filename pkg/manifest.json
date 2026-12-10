@@ -8,7 +8,7 @@
   "description": "Makes the factory screen feel faster: shorter screen-change animations (you pick the time) and fewer GUI log writes. Changes nothing on the system: the tweaks run inside the HMI at start-up. Uninstall and restart to get the stock behaviour back.",
   "minDaemon": "0.1.0",
   "depends": "cmu-re-store (>= 0.7.0.2)",
-  "conflicts": "",
+  "conflicts": "cmu-re-skin-revised",
   "restart": true,
   "config": {
     "fields": [
